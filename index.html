@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANTOS ALVAREZ RICCARDI</title>
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script>
+(() => {
+    'use strict'
+
+    const forms = document.querySelectorAll('.needs-validation')
+
+    Array.from(forms).forEach(form => {
+        form.addEventListener('submit', event => {
+
+            if (!form.checkValidity()) {
+                event.preventDefault()
+                event.stopPropagation()
+            }
+
+            form.classList.add('was-validated')
+
+        }, false)
+    })
+})()
+</script>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top portfolio-navbar">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">SANTOS ALVAREZ RICCARDI</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">PROJECTS</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+   <!-- HERO SECTION -->
+<section class="hero-section">
+
+    <img src="imagenes_DD/hero.png" class="hero-banner" alt="Portfolio cover">
+
+    <div class="container hero-content">
+
+        <p class="small-title">BUENOS AIRES · ARGENTINA</p>
+
+        <p>
+            Soy estudiante de tercer año de la Licenciatura en Diseño en la Universidad Torcuato Di Tella.
+            Trabajo en proyectos de diseño de información, objetos, espacios e identidades.
+        </p>
+
+        <p>
+            I am a third-year Design student at Universidad Torcuato Di Tella.
+            My work explores information design, object design, spatial design and visual identities.
+        </p>
+
+        <a href="#projects" class="btn btn-success me-2">VIEW PROJECTS</a>
+        <a href="#contact" class="btn btn-outline-light">CONTACT ME</a>
+
+    </div>
+
+</section>
+
+    <!-- CAROUSEL SECTION -->
+    <section id="categories" class="categories-section">
+        <div class="container">
+            <h3>CATEGORÍAS / CATEGORIES</h3>
+
+            <p class="section-intro">
+                El portfolio se organiza en cuatro áreas principales del diseño.
+            </p>
+
+            <div id="portfolioCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="3"></button>
+                </div>
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <img src="imagenes_DD/info.png" class="d-block w-100 carousel-image" alt="Information Design">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>DISEÑO DE INFORMACIÓN / INFORMATION DESIGN</h5>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imagenes_DD/objetos.png" class="d-block w-100 carousel-image" alt="Object Design">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>DISEÑO DE OBJETOS / OBJECT DESIGN</h5>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imagenes_DD/espacios.png" class="d-block w-100 carousel-image" alt="Spatial Design">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>DISEÑO DE ESPACIOS / SPATIAL DESIGN</h5>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imagenes_DD/identidades.png" class="d-block w-100 carousel-image" alt="Identity Design">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>DISEÑO DE IDENTIDADES / IDENTITY DESIGN</h5>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS GRID SECTION -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h3>PROYECTOS / PROJECTS</h3>
+
+            <p class="section-intro">
+                Una selección de trabajos desarrollados durante mi formación y práctica personal.
+            </p>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <img src="imagenes_DD/charly.png" class="card-img-top" alt="Charly vs Spinetta">
+                        <div class="card-body">
+                            <h5 class="card-title">CHARLY VS SPINETTA</h5>
+                            <p class="card-text">Gráfico informativo sobre dos figuras centrales del rock nacional argentino.</p>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#charlyModal">VER PROYECTO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <img src="imagenes_DD/outer.png" class="card-img-top" alt="OUTER">
+                        <div class="card-body">
+                            <h5 class="card-title">OUTER</h5>
+                            <p class="card-text">Proyector portátil bluetooth pensado para contexto de camping.</p>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#outerModal">VER PROYECTO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <img src="imagenes_DD/apoyo-moral.png" class="card-img-top" alt="Apoyo Moral">
+                        <div class="card-body">
+                            <h5 class="card-title">APOYO MORAL</h5>
+                            <p class="card-text">Accesorio para silla plástica Colombraro, diseñado para playa y camping.</p>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#apoyoModal">VER PROYECTO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <img src="imagenes_DD/st-ranch.png" class="card-img-top" alt="ST-Ranch">
+                        <div class="card-body">
+                            <h5 class="card-title">ST-RANCH</h5>
+                            <p class="card-text">Equipamiento urbano modular para el Skatepark del Parque Saint-Tropez.</p>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#ranchModal">VER PROYECTO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <img src="imagenes_DD/oni.png" class="card-img-top" alt="O.N.I.">
+                        <div class="card-body">
+                            <h5 class="card-title">O.N.I.</h5>
+                            <p class="card-text">Objeto No Identificado desarrollado desde exploraciones materiales.</p>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#oniModal">VER PROYECTO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <img src="imagenes_DD/sudoq.png" class="card-img-top" alt="SUDO_Q">
+                        <div class="card-body">
+                            <h5 class="card-title">SUDO_Q</h5>
+                            <p class="card-text">Proyecto personal de gráfica futbolística y abstracción narrativa.</p>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#sudoqModal">VER PROYECTO</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+
+    <div class="container">
+
+        <h3>CONTACTO / CONTACT</h3>
+
+        <p class="section-intro">
+            Para consultas, proyectos o contacto profesional.
+        </p>
+
+        <form class="row g-3 needs-validation" novalidate>
+
+            <div class="col-md-6">
+                <label for="name" class="form-label">NAME</label>
+                <input type="text" class="form-control" id="name" required>
+
+                <div class="invalid-feedback">
+                    Please enter your name.
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <label for="email" class="form-label">EMAIL</label>
+                <input type="email" class="form-control" id="email" required>
+
+                <div class="invalid-feedback">
+                    Please enter a valid email.
+                </div>
+            </div>
+
+            <div class="col-12">
+                <label for="message" class="form-label">MESSAGE</label>
+
+                <textarea
+                    class="form-control"
+                    id="message"
+                    rows="5"
+                    required></textarea>
+
+                <div class="invalid-feedback">
+                    Please enter a message.
+                </div>
+            </div>
+
+            <div class="col-12">
+                <button class="btn btn-success" type="submit">
+                    SEND MESSAGE
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+    </section>
+
+    <!-- MODALS -->
+
+    <div class="modal fade" id="charlyModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title">CHARLY VS SPINETTA</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="imagenes_DD/charly.png" class="img-fluid modal-image" alt="Charly vs Spinetta">
+                    <p>Gráfico esquemático desarrollado para organizar y comunicar información sobre dos músicos centrales del rock nacional argentino.</p>
+                    <p><strong>MATERIA:</strong> VISUALIZACIÓN DE LA INFORMACIÓN</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="outerModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title">OUTER</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="imagenes_DD/outer.png" class="img-fluid modal-image" alt="OUTER">
+                    <p>Diseño de un proyector portátil bluetooth pensado para situaciones de camping, transporte y uso al aire libre.</p>
+                    <p><strong>MATERIA:</strong> LABORATORIO DE DISEÑO 3</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="apoyoModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title">APOYO MORAL</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="imagenes_DD/apoyo-moral.png" class="img-fluid modal-image" alt="Apoyo Moral">
+                    <p>Accesorio impreso en 3D para silla plástica Colombraro. Permite apoyar bebidas y sumar un destapador integrado.</p>
+                    <p><strong>MATERIA:</strong> LABORATORIO DE DISEÑO 4</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="ranchModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title">ST-RANCH</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="imagenes_DD/st-ranch.png" class="img-fluid modal-image" alt="ST-Ranch">
+                    <p>Sistema de mobiliario urbano modular pensado para generar zonas de descanso, sombra y encuentro en el Skatepark del Parque Saint-Tropez.</p>
+                    <p><strong>MATERIA:</strong> LABORATORIO DE DISEÑO 4</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="oniModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title">O.N.I.</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="imagenes_DD/oni.png" class="img-fluid modal-image" alt="O.N.I.">
+                    <p>Objeto No Identificado desarrollado desde la exploración material, el prototipado y la documentación técnica.</p>
+                    <p><strong>MATERIA:</strong> INGENIERÍA DE MATERIALES</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="sudoqModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title">SUDO_Q</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="imagenes_DD/sudoq.png" class="img-fluid modal-image" alt="SUDO_Q">
+                    <p>Proyecto personal de gráfica futbolística argentina, basado en síntesis visual, símbolos e identidad deportiva.</p>
+                    <p><strong>TIPO:</strong> PROYECTO PERSONAL</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>SANTOS ALVAREZ RICCARDI · PORTFOLIO DE DISEÑO</p>
+            <p>© 2026 · BUENOS AIRES, ARGENTINA</p>
+        </div>
+    </footer>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
